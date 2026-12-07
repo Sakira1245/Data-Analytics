@@ -1,8 +1,14 @@
 <div align="center">
 
-# 📈 Data Analytics
+# 📈 Capstone Project: Stock Market Data Analysis
 
-**Python notebooks for pandas fundamentals, time series analysis, and stock market data analysis.**
+**Exploring stock price trends, volatility, and correlations with Python.**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 </div>
 
@@ -10,7 +16,7 @@
 
 ## 📖 Description
 
-Data Analytics is a collection of Jupyter notebooks that build from pandas basics to a full stock market analysis. It covers accessing and modifying data, sorting, filtering, handling missing values, time series, and visualization, and ends with a capstone project on stock price trends.
+This capstone project analyzes historical stock market data using Python. It cleans and explores the dataset, tracks price trends for selected companies (UNILEVERCL, BEXIMCO, RECKITTBEN, BATBC, and SAIHAMCOT), and applies rolling-window analysis, volatility measures, and correlation analysis to uncover patterns in prices and trading volume.
 
 ---
 
@@ -28,10 +34,9 @@ Data Analytics is a collection of Jupyter notebooks that build from pandas basic
 ## ✨ Features
 
 - 🧹 **Data Cleaning & EDA**: summary statistics, missing value handling, and outlier detection
-- 🔎 **Sorting & Filtering**: accessing, modifying, and filtering DataFrame data
-- 🕒 **Time Series Analysis**: datetime indexing, slicing, and rolling-window moving averages
-- 📉 **Trend Visualization**: closing price trends over time for selected companies
-- 📊 **Volatility Analysis**: rolling standard deviation and daily price changes
+- 📉 **Stock Price Trends**: closing price trends over time for selected companies
+- 🕒 **Moving Averages**: rolling-window analysis to smooth prices and reveal trends
+- 📊 **Volatility Analysis**: rolling standard deviation and daily price change (Close − Open)
 - 🔥 **Correlation Heatmaps**: relationships between Open, High, Low, Close, and trading volume
 - 🏆 **Top Companies by Volume**: ranking stocks by total trading volume
 
